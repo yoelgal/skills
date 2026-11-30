@@ -48,8 +48,8 @@ when it is.>
 
 ## Testing
 
-<How the change is proved: the tests it adds and whether they fail without it, a check CI does not run, and before and
-after output when the Verification rule below applies.>
+<How the change is proved: the tests it adds and whether they fail without it, a check CI does not run, before and
+after output when the Verification rule below applies, and before and after media when the change touches UI.>
 
 ## Notes
 
@@ -81,6 +81,21 @@ the prefix, follow the title rules in the writing rules, in 72 characters or few
 - If the change alters a contract, name each caller in Notes and say what the change does to it.
 - Do not claim more than the change does.
 - Check the title and the description for secrets and private details before you submit.
+
+## Screenshots and recordings
+
+A change a person can see in a browser or an app shows it before and after: a page, a component, copy, a layout or a
+flow. A change behind a flag shows the flag on.
+
+- Drive the real UI with `agent-browser`. Take the before state on the base branch and the after state on this one.
+- A static change gets screenshots at desktop and phone width. A flow, such as a dialog or a download, gets a recording
+  at real speed.
+- Put each pair side by side in a two-column table under `## Testing`. More than two pairs go in `<details>`. A new page
+  has no before, so show the entry point that leads to it.
+- GitHub renders only media uploaded to it. If you can't upload, publish the files on an Artifact, link it from Testing,
+  and say who can open it.
+- If the UI can't be reached, for example with no test data, write "Not checked:" and the reason. A screen staged with
+  mocked data is labelled as staged.
 
 ## Before and after diagrams
 
